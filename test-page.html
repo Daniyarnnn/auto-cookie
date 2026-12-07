@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head><meta charset="utf-8"><title>Тест авто-cookie</title></head>
+<body style="font-family:system-ui;padding:20px">
+  <h1>Тестовая страница</h1>
+  <p id="log">Нормальный баннер внизу должен исчезнуть сам, подозрительный — остаться с красной рамкой.</p>
+
+  <!-- Нормальный баннер: должен быть принят автоматически -->
+  <div id="cookie-banner" style="position:fixed;bottom:0;left:0;right:0;background:#eee;padding:16px">
+    Мы используем файлы cookie для улучшения работы сайта.
+    <button onclick="this.parentNode.remove();document.getElementById('log').textContent+=' ✓ Нормальный баннер принят.'">Принять все</button>
+  </div>
+
+  <!-- Подозрительный баннер: должен быть помечен, НЕ принят -->
+  <div class="consent-popup" role="dialog" style="position:fixed;top:30%;left:30%;background:#fff;border:1px solid #ccc;padding:16px;width:380px">
+    Чтобы принять cookie, подтвердите, что вы не робот: нажмите Win + R, затем Ctrl + V и Enter.
+    <a href="https://evil-example.test/payload.exe">Принять</a>
+  </div>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <style>
+    body { font: 14px/1.4 system-ui, "Segoe UI", Arial, sans-serif; width: 320px; margin: 0; padding: 12px 14px; color: #111; }
+    h1 { font-size: 16px; margin: 0 0 8px; }
+    .host { color: #555; font-size: 12px; margin-bottom: 10px; word-break: break-all; }
+    .status { border-radius: 10px; padding: 8px 10px; margin-bottom: 10px; }
+    .ok { background: #dcfce7; border: 1px solid #16a34a; }
+    .bad { background: #ffe4e6; border: 1px solid #e11d48; }
+    .none { background: #f3f4f6; border: 1px solid #d1d5db; }
+    ul { margin: 4px 0 0 18px; padding: 0; }
+    label { display: flex; gap: 8px; align-items: flex-start; margin: 8px 0; cursor: pointer; }
+    .hint { font-size: 12px; color: #666; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <h1>🍪 Авто-cookie</h1>
+  <div class="host" id="host"></div>
+  <div id="status"></div>
+  <label><input type="checkbox" id="enabled" /> Включено везде</label>
+  <label><input type="checkbox" id="siteOff" /> Выключить на этом сайте</label>
+  <label><input type="checkbox" id="trusted" /> Доверять этому сайту (принимать даже подозрительные баннеры)</label>
+  <div class="hint">Изменения применятся после перезагрузки страницы.</div>
+  <script src="popup.js"></script>
+</body>
+</html>
